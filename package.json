@@ -38,9 +38,9 @@
     "@changesets/cli": "^3.2.0",
     "@kamod-ch/tracking": "workspace:*",
     "@types/node": "^26.6.12",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.97.0",
-    "typescript": "^7.0.2"
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "typescript": "^7.1.2"
   },
   "packageManager": "pnpm@11.25.0"
 }
