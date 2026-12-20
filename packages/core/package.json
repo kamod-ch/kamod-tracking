@@ -70,12 +70,12 @@
     "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
     "@typescript/typescript6": "^6.0.2",
-    "jsdom": "^31.2.0",
+    "jsdom": "^31.3.0",
     "pg": "^8.23.1",
     "preact": "^11.3.0",
     "preact-render-to-string": "^6.8.4",
     "tsup": "^9.0.0",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
